@@ -1,7 +1,7 @@
 {
   "name": "avi-korssia-video",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "Vidéo motion design AVI KORSSIA IMMOBILIER (1080x1920, 30 FPS)",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -10,6 +10,10 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "@remotion/google-fonts": "^4.0.549",
+    "@remotion/media": "^4.0.549",
+    "@remotion/transitions": "^4.0.549",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.549"
@@ -26,7 +30,8 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "render": "remotion render AviKorssia out/avi-korssia-immobilier.mp4 --codec=h264 --crf=18"
   },
   "allowScripts": {
     "esbuild": false

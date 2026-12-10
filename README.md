@@ -1,54 +1,18 @@
-# Remotion video
+# Test technique — Alternance IA · AVI KORSSIA IMMOBILIER
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+Candidat : Faniry Niaina RANDRIANASOLO
 
-Welcome to your Remotion project!
+## Contenu du dépôt
 
-## Commands
+| Dossier | Exercice |
+|---|---|
+| [`part2-video-motion-design/`](part2-video-motion-design/) | Exercice 02 — Vidéo motion design de 20 à 40 s, format vertical 9:16 |
 
-**Install Dependencies**
+## Exercice 02 — Vidéo motion design
 
-```console
-npm i --loglevel=error
-```
+- Format : 1080 × 1920, 30 FPS, 33 secondes, MP4.
+- Choix créatifs : une direction « Le Trait ». Une ligne fine, comme sur un plan d'architecte, relie les scènes et rappelle l'élégance du logo, dans la palette imposée (bleu nuit #09072E, bordeaux #7A1E26, blanc, crème).
+- Outils : Remotion (React / TypeScript), illustrations vectorielles animées, polices sous licence SIL OFL, musique libre de droits (Pixabay).
+- Contenus : uniquement le nom de l'agence, ses trois activités (Transaction · Gestion · Location) et des informations du site officiel. Aucun avis, chiffre ou prestation inventé.
 
-**Start Preview**
-
-```console
-npm run dev
-```
-
-**Render video**
-
-```console
-npx remotion render
-```
-
-**Upgrade Remotion**
-
-```console
-npx remotion upgrade
-```
-
-## Docs
-
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
-
-## Help
-
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
-
-## License
-
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Instructions pour lancer et exporter la vidéo : voir [`part2-video-motion-design/README.md`](part2-video-motion-design/README.md).
