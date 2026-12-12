@@ -1,0 +1,80 @@
+[
+  {
+    "message_id": "demo-001",
+    "date": "2026-12-08T08:12:00.000Z",
+    "nom": "Claire Martin",
+    "email": "claire.martin@exemple.fr",
+    "téléphone": null,
+    "objet": "Recherche T2",
+    "catégorie": "Location",
+    "résumé": "Demande classée Location par règles de test (simulation).",
+    "informations_manquantes": "budget ; date d'entrée souhaitée",
+    "brouillon": "Bonjour Claire Martin,\n\nMerci pour votre message concernant votre demande (location). Afin de vous répondre au mieux, pourriez-vous nous indiquer : budget, date d'entrée souhaitée ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  },
+  {
+    "message_id": "demo-002",
+    "date": "2026-12-08T09:03:00.000Z",
+    "nom": "Julien Morel",
+    "email": "j.morel@exemple.fr",
+    "téléphone": "06 12 34 56 78",
+    "objet": "Vente de mon appartement",
+    "catégorie": "Transaction",
+    "résumé": "Demande classée Transaction par règles de test (simulation).",
+    "informations_manquantes": "adresse du bien ; type et surface du bien",
+    "brouillon": "Bonjour Julien Morel,\n\nMerci pour votre message concernant votre demande (transaction). Afin de vous répondre au mieux, pourriez-vous nous indiquer : adresse du bien, type et surface du bien ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  },
+  {
+    "message_id": "demo-003",
+    "date": "2026-12-08T10:40:00.000Z",
+    "nom": "Sophie Bernard",
+    "email": "sophie.bernard@exemple.fr",
+    "téléphone": null,
+    "objet": "Quittance",
+    "catégorie": "Gestion",
+    "résumé": "Demande classée Gestion par règles de test (simulation).",
+    "informations_manquantes": "adresse du logement ; période concernée",
+    "brouillon": "Bonjour Sophie Bernard,\n\nMerci pour votre message concernant votre demande (gestion). Afin de vous répondre au mieux, pourriez-vous nous indiquer : adresse du logement, période concernée ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  },
+  {
+    "message_id": "demo-004",
+    "date": "2026-12-08T13:25:00.000Z",
+    "nom": null,
+    "email": "contact.client@exemple.fr",
+    "téléphone": null,
+    "objet": "Rappel",
+    "catégorie": "À qualifier",
+    "résumé": "Demande classée À qualifier par règles de test (simulation).",
+    "informations_manquantes": "objet de la demande",
+    "brouillon": "Bonjour,\n\nMerci pour votre message. Pourriez-vous nous préciser l'objet de votre demande afin que nous puissions vous orienter vers la bonne personne ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  },
+  {
+    "message_id": "demo-006",
+    "date": "2026-12-08T14:10:00.000Z",
+    "nom": "Thomas Leroy",
+    "email": "thomas.leroy@exemple.fr",
+    "téléphone": null,
+    "objet": "Question sur mon bien",
+    "catégorie": "À qualifier",
+    "résumé": "Contrôle manuel requis : réponse IA non conforme (JSON invalide).",
+    "informations_manquantes": null,
+    "brouillon": null,
+    "statut": "À vérifier"
+  },
+  {
+    "message_id": "demo-007",
+    "date": "2026-12-08T15:45:00.000Z",
+    "nom": "Marc Petit",
+    "email": "marc.petit@exemple.fr",
+    "téléphone": null,
+    "objet": "Achat maison",
+    "catégorie": "Transaction",
+    "résumé": "Demande classée Transaction par règles de test (simulation).",
+    "informations_manquantes": "adresse du bien ; type et surface du bien",
+    "brouillon": "Bonjour Marc Petit,\n\nMerci pour votre message concernant votre demande (transaction). Afin de vous répondre au mieux, pourriez-vous nous indiquer : adresse du bien, type et surface du bien ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  }
+]

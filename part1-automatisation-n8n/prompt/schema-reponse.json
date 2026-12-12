@@ -1,0 +1,47 @@
+{
+  "type": "OBJECT",
+  "properties": {
+    "categorie": {
+      "type": "STRING",
+      "enum": [
+        "Transaction",
+        "Gestion",
+        "Location",
+        "À qualifier"
+      ]
+    },
+    "nom": {
+      "type": "STRING",
+      "nullable": true
+    },
+    "email": {
+      "type": "STRING",
+      "nullable": true
+    },
+    "telephone": {
+      "type": "STRING",
+      "nullable": true
+    },
+    "resume": {
+      "type": "STRING"
+    },
+    "informations_manquantes": {
+      "type": "ARRAY",
+      "items": {
+        "type": "STRING"
+      }
+    },
+    "brouillon": {
+      "type": "STRING"
+    }
+  },
+  "required": [
+    "categorie",
+    "nom",
+    "email",
+    "telephone",
+    "resume",
+    "informations_manquantes",
+    "brouillon"
+  ]
+}

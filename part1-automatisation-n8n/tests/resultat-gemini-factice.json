@@ -1,0 +1,80 @@
+[
+  {
+    "message_id": "demo-001",
+    "date": "2026-12-08T08:12:00.000Z",
+    "nom": "Claire Martin",
+    "email": "claire.martin@exemple.fr",
+    "téléphone": null,
+    "objet": "Recherche T2",
+    "catégorie": "Location",
+    "résumé": "Recherche d’un T2 à louer à Lyon.",
+    "informations_manquantes": "budget ; date d'entrée",
+    "brouillon": "Bonjour Claire Martin, merci pour votre message. Quel est votre budget et votre date d’entrée souhaitée ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  },
+  {
+    "message_id": "demo-002",
+    "date": "2026-12-08T09:03:00.000Z",
+    "nom": "Julien Morel",
+    "email": "j.morel@exemple.fr",
+    "téléphone": "06 12 34 56 78",
+    "objet": "Vente de mon appartement",
+    "catégorie": "Transaction",
+    "résumé": "Souhaite vendre son appartement.",
+    "informations_manquantes": "adresse du bien",
+    "brouillon": "Bonjour, merci pour votre message. Pourriez-vous nous indiquer l’adresse du bien ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  },
+  {
+    "message_id": "demo-003",
+    "date": "2026-12-08T10:40:00.000Z",
+    "nom": "Sophie Bernard",
+    "email": "sophie.bernard@exemple.fr",
+    "téléphone": null,
+    "objet": "Quittance",
+    "catégorie": "Gestion",
+    "résumé": "Demande une copie de sa quittance.",
+    "informations_manquantes": "période concernée",
+    "brouillon": "Bonjour, pour quelle période souhaitez-vous la quittance ?\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À valider"
+  },
+  {
+    "message_id": "demo-004",
+    "date": "2026-12-08T13:25:00.000Z",
+    "nom": null,
+    "email": "contact.client@exemple.fr",
+    "téléphone": null,
+    "objet": "Rappel",
+    "catégorie": "À qualifier",
+    "résumé": "Contrôle manuel requis : catégorie non autorisée (Autre).",
+    "informations_manquantes": null,
+    "brouillon": null,
+    "statut": "À vérifier"
+  },
+  {
+    "message_id": "demo-006",
+    "date": "2026-12-08T14:10:00.000Z",
+    "nom": "Thomas Leroy",
+    "email": "thomas.leroy@exemple.fr",
+    "téléphone": null,
+    "objet": "Question sur mon bien",
+    "catégorie": "À qualifier",
+    "résumé": "Contrôle manuel requis : appel IA en échec (404 - models/modele-inexistant-test-erreur is not found).",
+    "informations_manquantes": null,
+    "brouillon": null,
+    "statut": "À vérifier"
+  },
+  {
+    "message_id": "demo-007",
+    "date": "2026-12-08T15:45:00.000Z",
+    "nom": "Marc Petit",
+    "email": "marc.petit@exemple.fr",
+    "téléphone": null,
+    "objet": "Achat maison",
+    "catégorie": "Gestion",
+    "résumé": "Visite gratuite. [Alerte : le brouillon contient un prix, un numéro ou un lien : à relire]",
+    "informations_manquantes": null,
+    "brouillon": "Bonjour, la visite est gratuite et le prix est de 150 000 €.\n\nL'équipe AVI KORSSIA IMMOBILIER",
+    "statut": "À vérifier"
+  }
+]

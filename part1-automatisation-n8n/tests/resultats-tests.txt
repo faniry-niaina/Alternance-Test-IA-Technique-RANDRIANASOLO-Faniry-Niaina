@@ -1,0 +1,46 @@
+Tests automatisés exécutés le 12/12/2026 03:36 dans n8n 2.43.4 (CLI), sur le workflow final (workflow/avi-korssia-tri-demandes.json).
+Google Sheets remplacé par un fichier local ; Gemini simulé ou factice (voir README, section 7).
+
+--- Scénario : simulation · statut n8n : success
+OK   exécution n8n terminée sans erreur
+OK   aucun nœud d'envoi dans le workflow
+OK   6 lignes dans le tableau (7 messages, dont 1 doublon)
+OK   cas 1 · Location
+OK   cas 1 · budget et date d'entrée demandés
+OK   cas 2 · Transaction
+OK   cas 2 · téléphone extrait de l'e-mail
+OK   cas 3 · Gestion
+OK   cas 4 · À qualifier
+OK   cas 4 · nom absent → vide
+OK   cas 5 · doublon détecté dans le lot
+OK   cas 6 · erreur IA → À vérifier, sans brouillon
+OK   cas 7 · Transaction
+OK   statuts autorisés uniquement
+OK   catégories autorisées uniquement
+RÉSULTAT : tous les contrôles passent
+
+--- Scénario : rejeu · statut n8n : success
+OK   exécution n8n terminée sans erreur
+OK   aucun nœud d'envoi dans le workflow
+OK   toujours 6 lignes après avoir rejoué les mêmes messages
+OK   les 7 messages sont reconnus comme doublons
+OK   aucun appel à l'IA lors du rejeu
+RÉSULTAT : tous les contrôles passent
+
+--- Scénario : gemini-factice · statut n8n : success
+OK   exécution n8n terminée sans erreur
+OK   aucun nœud d'envoi dans le workflow
+OK   6 lignes dans le tableau
+OK   cas 1 · réponse valide → À valider
+OK   cas 2 · e-mail inventé par l'IA remplacé par celui de l'expéditeur
+OK   cas 2 · téléphone présent dans l'e-mail conservé
+OK   cas 3 · JSON entouré de ``` accepté
+OK   cas 3 · téléphone inventé supprimé
+OK   cas 4 · catégorie hors liste → À qualifier + À vérifier
+OK   cas 6 · erreur HTTP 404 → conservé en À vérifier
+OK   cas 7 · brouillon avec prix → alerte et À vérifier
+RÉSULTAT : tous les contrôles passent
+
+--- Scénario : vrai nœud HTTP Gemini avec une clé factice
+OK   les 6 demandes sont conservées en À vérifier malgré le refus de Google
+     réponse de Google : Contrôle manuel requis : appel IA en échec (API key not valid. Please pass a valid API key.).
